@@ -1,13 +1,17 @@
 {
-    "name": "update.apk",
-    "size": 511771,
-    "compressedSize": 1327288,
-    "app": {
-      "name": "Coresecurity Supervisor",
-      "package": "com.hawkstec.app_sup.demo",
-      "version": {
-        "code": 10002,
-        "name": "1.0.2"
-      }
-    }
+  "name": "update.apk",
+  "size": 511771,
+  "compressedSize": 1327288,
+  "app": {
+    "name": "Coresecurity Supervisor",
+    "package": "com.hawkstec.app_sup.demo",
+    "version": {
+      "code": 10012,
+      "name": "1.0.12"
+    },
+    "minCode": 10012
+  },
+  "apk": {
+    "url": "https://raw.githubusercontent.com/HawksSupport/apps_coresecurity/master/supervisor/update.apk"
   }
+}
